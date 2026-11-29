@@ -40,7 +40,7 @@ export default function VenueSection() {
 
         <p className="text-xs font-serif text-amber-950 font-semibold mb-5 flex items-center justify-center gap-1.5">
           <Navigation className="w-3.5 h-3.5 text-gold-600" />
-          <span>Wedding Procession: <strong className="text-stone-900">Galodiya</strong> to <strong className="text-stone-900">New Metral</strong></span>
+          <span>Wedding Procession: <strong className="text-stone-900">Galodiya</strong> to <strong className="text-stone-900">Navi Metral</strong></span>
         </p>
 
         {/* Minimal Google Maps Button */}

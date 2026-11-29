@@ -72,7 +72,7 @@ export default function Home() {
         {/* Live Countdown Timer */}
         <CountdownTimer />
 
-        {/* Venue & Procession Route (C.K. House, Metral & Galodiya to Metral) */}
+        {/* Venue & Procession Route (Navi Metral Primary School, SH9, Khedbrahma) */}
         <VenueSection />
 
         {/* Minimal Footer */}

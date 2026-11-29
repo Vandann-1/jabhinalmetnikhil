@@ -11,7 +11,7 @@ export default function ScratchDate() {
     const gCalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(
       "Wedding of Hinal & Nikhil"
     )}&details=${encodeURIComponent(
-      "Hast Melap & Wedding Ceremony of Hinal & Nikhil. Procession from Galodiya to New Metral, Khedbrahma, Gujarat. #JabHinalMetNikhil"
+      "Hast Melap & Wedding Ceremony of Hinal & Nikhil. Procession from Galodiya to Navi Metral Primary school, SH9, Khedbrahma, GJ. #JabHinalMetNikhil"
     )}&location=${encodeURIComponent(
       weddingData.venue.fullAddress
     )}&dates=20270126T123000/20270126T193000&ctz=Asia/Kolkata`;
@@ -74,7 +74,7 @@ export default function ScratchDate() {
         {/* Procession Route */}
         <p className="text-xs font-serif text-stone-700 font-medium flex items-center justify-center gap-1.5 mt-1 mb-5">
           <Navigation className="w-3.5 h-3.5 text-gold-700 shrink-0" />
-          <span>Procession: <strong className="text-stone-900 font-bold">Galodiya</strong> to <strong className="text-stone-900 font-bold">New Metral</strong></span>
+          <span>Procession: <strong className="text-stone-900 font-bold">Galodiya</strong> to <strong className="text-stone-900 font-bold">Navi Metral</strong></span>
         </p>
 
         {/* Add to Calendar Button */}

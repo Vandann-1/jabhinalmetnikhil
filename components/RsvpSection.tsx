@@ -10,7 +10,7 @@ export default function RsvpSection() {
 
   const handleSendViaWhatsApp = () => {
     const message = `Namaste! 🙏\n\n*Wedding RSVP for ${couple.bride.firstName} & ${couple.groom.firstName}*\n\n` +
-      `We are delighted to confirm our attendance for the wedding celebrations on 26th January 2027 in New Metral!\n\n` +
+      `We are delighted to confirm our attendance for the wedding celebrations on 26th January 2027 in Navi Metral!\n\n` +
       `Looking forward to celebrating ${couple.hashtag}! 💖✨`;
 
     const encoded = encodeURIComponent(message);
