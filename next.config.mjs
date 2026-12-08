@@ -14,5 +14,5 @@ const nextConfig = {
     ],
   },
 };
-
+//ww
 export default nextConfig;
